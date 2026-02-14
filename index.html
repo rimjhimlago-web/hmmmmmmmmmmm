@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Arushi ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+html,body{height:100%;overflow:hidden;background:#000;}
+
+.page{
+  position:absolute;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:30px;
+  color:white;
+  background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+}
+.page.active{display:flex;}
+
+h1{
+  font-size:clamp(28px,6vw,64px);
+  color:#ff4d6d;
+  margin-bottom:20px;
+  text-shadow:0 0 20px #ff4d6d;
+}
+
+p{
+  font-size:17px;
+  line-height:1.9;
+  max-width:900px;
+  margin-bottom:25px;
+}
+
+button{
+  padding:12px 34px;
+  font-size:16px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  margin:10px;
+}
+
+.next{background:#fff;color:#000;}
+.yes{background:#ff4d6d;color:white;}
+.no{background:#555;color:white;position:relative;}
+
+.drop{
+  position:fixed;
+  top:-10vh;
+  font-size:22px;
+  animation:fall linear forwards;
+  pointer-events:none;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+  <div>
+    <h1>Will you be my Valentine, Arushi? ❤️</h1>
+    <button class="yes" onclick="go(1)">YES</button>
+    <button class="no" onmouseover="run(this)">NO</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div>
+    <h1>Arushi 💖</h1>
+    <p>
+    You entered my life quietly 🌸<br>
+    Yet everything felt different ✨<br>
+    Your presence feels warm 💕<br>
+    Your smile feels comforting 😊<br>
+    Your name brings calm 🌙<br>
+    Your vibe feels safe 🤍<br>
+    You make moments lighter 🌷<br>
+    You make thoughts softer 🕊️<br>
+    You matter more than you know 💫<br>
+    This is just honest ✨
+    </p>
+    <button class="next" onclick="go(2)">Next ➜</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <di
